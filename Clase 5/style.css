@@ -1,0 +1,7 @@
+/* 
+Seleccionar TODOS los h2 y aplicar que el color de texto sea rojo
+*/
+h2{
+    /* La propiedad color define el color de un texto, el valor red significa rojo */
+    color: red;
+}
