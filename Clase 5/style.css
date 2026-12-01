@@ -1,7 +1,79 @@
 /* 
+@import url() Ordena al navegador a descargar cierto archivo de css y ejecutarlo
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* 
 Seleccionar TODOS los h2 y aplicar que el color de texto sea rojo
 */
 h2{
-    /* La propiedad color define el color de un texto, el valor red significa rojo */
-    color: red;
+    /* La propiedad color define el color de un texto */
+    color: #e86868;
+
+    /* Tamaño de fuente */
+    font-size: 12px;
+
+    /* Color de fondo */
+    background-color: black;
+}
+
+/* 
+Los selectores de CSS nos permite seleccionar/filtrar grupos de elementos para poder darle estilos:
+
+Selector de elementos: Permite seleccionar un elemento por su nombre de elemento, entonces h2{} selecciona a TODOS los h2 de la pagina
+
+Selector de clase: Permite seleccionar un grupo de elementos por su nombre de clase
+
+Especificidad en CSS:
+Un selector tiene mas VALOR segun mas especifico sea, por ende un selector de clase SIEMPRE va a ganar a un selector de elementos, porque la clase es mas especifica
+
+Cascadada de CSS (Cascade style sheet):
+En caso de que 2 propiedades disputen por la misma especificidad va a ganar el ultimo que se haya escrito
+
+
+Para tener un buen dominio de css hay que conocer las propiedades, para saber hasta que punto algo se puede estilar
+
+Texto:
+    - font-size: Tamaño de fuente
+    - color: Color de un texto
+    - word-spacing: espaciado entre palabras
+    - letter-spacing: Espaciado entre letras
+    - line-height: Altura de linea (interlineado)
+    - text-align: Alineamento de texto
+    - font-family: Fuente (familia de fuente)
+    - font-weight: Peso de la fuenta (que tan negrita o liviana es la fuente). Depende 100% de cada fuente
+    - text-decoration
+    - text-shadow
+*/
+
+.nombre-marca{
+    color: blueviolet;
+    font-size: 48px;
+}
+
+.principal{
+    color: rgb(3, 50, 3);
+    background-color: rgb(100, 100, 234);
+   /*  word-spacing: 30px;
+    letter-spacing: 10px; */
+    text-align: center;
+   /*  font-family: Verdana, Geneva, Tahoma, sans-serif; */
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+}
+
+.btn{
+    color: white; 
+    background-color: black;
+    border: none;
+}
+
+.btn-principal{
+    background-color: blueviolet;
+}
+
+p{
+    /* line-height: 80px; */
+    text-align: justify;
 }
