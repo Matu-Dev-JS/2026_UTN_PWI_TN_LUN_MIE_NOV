@@ -1,0 +1,79 @@
+/* 
+Fuentes y texto:
+    color
+    font-size
+    text-align
+    font-family
+    font-weight
+    letter-spacing
+    word-spacing
+
+    text-decoration: subrayados, sobrerayados, tachados
+    text-shadow: Sombras de texto
+    font-style: hacer que un texto este en italic
+
+Box modeling: propiedades que manejan las cajas de los elementos
+    background-color
+*/
+
+.title{
+    /* text-decoration: 1px double line-through red; */
+    /* text-decoration: 1px solid underline yellow; */
+
+    /* EL ORDEN DE LOS VALORES ES FIJO */
+    /* https://cssgenerator.org/text-shadow-css-generator.html */
+/*                  x   y  blur  color                */
+    /* text-shadow: 0px 0px 3px black; */
+    /* font-family: sans-serif;
+    background-color: black;
+    color: white;
+    text-shadow: 0 0 5px rgb(232, 99, 255);
+    font-style: normal; */
+}
+
+.caja{
+
+    /* El ancho de la caja */
+    width: 200px;
+    /* El alto de la caja */
+    height: 200px;
+    background-color: red;
+    display: inline-block;
+}
+
+/* 
+
+En css los elementos pueden ser:
+    en linea (inline):
+        - NO permite modificar dimensiones (ancho y alto)
+        - ocupa solo su contenido
+        - permite alineamiento (un elemento aldado del otro si hay espacio)
+
+        EJEMPLO: a, span, label
+
+    en bloque (block):
+        - permite modificar dimensiones (ancho y alto)
+        - ocupa todo un bloque
+
+        EJEMPLO: div, h1...h6, tags-semanticos, form, p
+
+    en linea y en bloque (inline-block)
+        - permite alineamiento (un elemento aldado del otro si hay espacio)
+        - permite modificar dimensiones (ancho y alto)
+
+        EJEMPLO: img, button, input, textarea, video, iframes
+
+Por defecto cada elemento debe ser de alguno de estas 3 categorias
+*/
+
+a{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+}
+
+button{
+    width: 100px;
+    height: 100px;
+    display: block;
+}
