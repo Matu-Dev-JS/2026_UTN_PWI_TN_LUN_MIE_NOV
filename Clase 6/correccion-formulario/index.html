@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Turistico</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h1 class="nombre-marca principal">Mi formulario de mi visita turistica</h1>
+    <form>
+        <div>
+            <label for='fullname'>Nombre </label> 
+            <input type="text" id='fullname' name="nombre">
+        </div>
+        
+        <div>
+            <label for="email"> Email:</label>
+            <input type="email" id="email" name="email">      
+        </div>
+
+        <div>
+            <label for="password">Contraseña</label>
+            <input type="password" id="password" name="password">
+        </div>
+
+        <div>
+            <label>Aplica como te sientes:</label>
+                
+            <div>
+                <label for="enojado">Enojado</label>
+                <input type="checkbox" id="enojado" name="emocion">
+            </div>
+            <div>
+                <label for="triste">Triste</label>
+                <input type="checkbox" id="triste" name="emocion">
+            </div>
+            <div>
+                <label for="feliz">Feliz</label>
+                <input type="checkbox" id="feliz" name="emocion">
+            </div>
+            <div>
+                <label for="ambivalente">Ambivalente</label>
+                <input type="checkbox" id="ambivalente" name="emocion">
+            </div>
+                
+        </div>
+            
+
+        <div>
+
+            <label>Que tan satisfecho te sentis con nuestro servicio?</label>
+            <div>
+                <label for="muy-satisfecho">Muy satisfecho</label>
+                <input type="radio" name="satisfaccion" id="muy-satisfecho">
+            </div>
+            <div>
+                <label for="satisfecho">Satisfecho</label>
+                <input type="radio" name="satisfaccion" id="satisfecho">
+            </div>
+            <div>
+                <label for="indiferente">Me fue indiferente</label>
+                <input type="radio" name="satisfaccion" id="indiferente">
+            </div>
+            <div>
+                <label for="insatisfecho">Insatisfecho</label>
+                <input type="radio" name="satisfaccion" id="insatisfecho">
+            </div>
+            <div>
+                <label for="muy-insatisfecho">Muy insatisfecho</label>
+                <input type="radio" name="satisfaccion" id="muy-insatisfecho">
+            </div>
+        </div>
+        <div>
+            <label for="comments">Comentarios adiconales</label>
+            <textarea id="comments" rows="3" cols="20" name="comentarios"></textarea> 
+        </div>
+        <div>
+            <label for="foto-bio">Foto biografia</label>
+            <input type="file" name="foto-bio" id="foto-bio" accept=".png,.jpg">
+        </div>
+
+        <div>
+            <label for="pais">Ubicacion visitada:</label>
+            <select id="pais" name="ubicacion-visitada">
+                <option value='AR'>Argentina</option>
+                <option value='BR'>Brasil</option>
+                <option value='CO'>Colombia</option>
+                <option value='UY'>Uruguay</option>
+                <option value="Cl">Chile</option>
+                <option value='0' selected disabled>no selecionado</option>
+            </select>
+        </div>
+
+        <button type="submit">Enviar</button>
+        
+    </form>
+    
+
+</body> 
+</html>
