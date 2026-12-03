@@ -16,6 +16,15 @@ Box modeling: propiedades que manejan las cajas de los elementos
     background-color
 */
 
+
+/* Selector universal, llama a todos los elementos de la pagina */
+/* Normalizacion del CSS */
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
 .title{
     /* text-decoration: 1px double line-through red; */
     /* text-decoration: 1px solid underline yellow; */
@@ -37,10 +46,39 @@ Box modeling: propiedades que manejan las cajas de los elementos
     width: 200px;
     /* El alto de la caja */
     height: 200px;
+   
+    /* 
+    cuando seteamos ancho y alto ese ancho y alto es hacia la caja de contenido POR DEFECTO
+    */
+
     background-color: red;
-    display: inline-block;
+    display: block;
+    /* 
+    padding:
+        10px (todos los lados)
+        10px 20px (vertical, horizontal)
+        10px 20px 30px (arriba, horizontal, abajo)
+        10px 20px 30px 40px (arriba, derecha, abajo, izquierda)
+    */
+    /* padding: 10px 30px; */
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 30px;
+    padding-left: 30px;
+    border: 4px solid black;
+    margin-left: 20px;
+
+    border-radius: 30px;
+    box-shadow: 
+        0px 0 10px 0px black,
+        300px 0 10px 0px black
+    ;
 }
 
+/* body{
+    background-color: black;
+}
+ */
 /* 
 
 En css los elementos pueden ser:
