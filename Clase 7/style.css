@@ -9,9 +9,9 @@
     background-color: greenyellow;
     height: 100vh;/* viewportheight, 100 vh = 100% de la altura del viewport */
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     justify-content: center;
-    align-items: center;
+    align-items: end;
 }
 
 .hijo{
