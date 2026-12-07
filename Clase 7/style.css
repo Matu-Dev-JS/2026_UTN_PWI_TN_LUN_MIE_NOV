@@ -1,0 +1,49 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.padre{
+    background-color: greenyellow;
+    height: 100vh;/* viewportheight, 100 vh = 100% de la altura del viewport */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.hijo{
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+    border: 1px;
+}
+
+.hijo-1{
+    background-color: red;
+}
+.hijo-2{
+    background-color: blue;
+}
+.hijo-3{
+    background-color: rgb(121, 121, 11);
+}
+
+/* 
+Flexbox
+Es una tecnologia de CSS que nos permite ajustar los elementos de la pantalla
+Se basa en el principio fundamental de "Un padre ordenando a sus hijos"
+Es una tecnologia UNIDIMENSIONAL:
+    Los hijos se ordenan horizontalmente: ROW
+    Los hijos se ordenan verticalmente: COLUMN
+
+Para activar flexbox sobre un padre simplemente debemos marcar en el padre que su display: flex;
+Al ser una flexbox tanto el elemento en si como sus hijos directos dejan se ser alcanzados por las reglas naturales del display (inline, inline-block, block)
+
+La flexbox por defecto tiene 
+    flex-direction: row;
+    justify-content: start;
+    aling-items: start;
+*/
