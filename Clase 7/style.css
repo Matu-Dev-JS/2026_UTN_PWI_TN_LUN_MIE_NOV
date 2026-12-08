@@ -74,11 +74,24 @@ header{
 a{
     color: white;
     text-decoration: none;
+    
+    padding: 10px 14px;
 }
 
 nav{
     display: flex;
-    gap: 20px
+    gap: 20px;
+}
+
+/* hover es un estado del elemento, representa cuando el usuario tiene su mouse encima del elemento */
+nav a:hover{
+    text-decoration: 1px solid white underline;
+    /* font-size: 18px; */
+    transform: scale(1.1);
+    background-color: #1f0d4e;
+    cursor: pointer;
+
+    transition: 300ms linear;
 }
 
 .bi-database{
@@ -125,6 +138,11 @@ SERVICIOS
     display: flex;
     flex-direction: column;
     gap: 10px;
+    cursor: pointer;
+}
+
+.service-card:hover{
+    transform: scale(1.05);
 }
 
 .service-card-header{
@@ -132,3 +150,9 @@ SERVICIOS
     flex-direction: row;
     justify-content: space-between;
 }
+
+
+/*
+Las transiciones sirven para que el cambio de valores de un punto A a un punto B sea mas suave
+
+*/
