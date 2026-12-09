@@ -1,5 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
 *{
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+    font-family: "Inter", sans-serif;
 }
+
+
+/*
+CSS VARIABLES
+Una variable sirve para guardar un valor, en este caso la variable --bg-color guarda el valor de background de mi pagina
+*/
+:root{
+    --dark-500: #1C1F25;
+    --dark-400: #212732;
+    --dark-300: #283044;
+    --dark-200: #373E52;
+
+    --text-color: #ffffff;
+}
+
+body{
+    /* llamamos a la variable --bg-color */
+    background-color: var(--bg-color);
+}
+
