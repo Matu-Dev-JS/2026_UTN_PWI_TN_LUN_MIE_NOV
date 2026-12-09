@@ -18,11 +18,69 @@ Una variable sirve para guardar un valor, en este caso la variable --bg-color gu
     --dark-300: #283044;
     --dark-200: #373E52;
 
-    --text-color: #ffffff;
+    --text-color: #BCBCBE;
+}
+
+a{
+    text-decoration: none;
 }
 
 body{
     /* llamamos a la variable --bg-color */
-    background-color: var(--bg-color);
+    background-color: var(--dark-500);
 }
 
+header{
+    height: 75px;
+    padding: 0 36px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__icon{
+    transform: scale(1.2);
+    color: white;
+}
+
+.header__nav{
+    display: flex;
+    flex-direction: row;
+    gap: 48px;
+}
+
+.header__nav a{
+    color: var(--text-color);
+    font-size: 13px;
+    font-weight: 700;
+    transition: 100ms linear;
+}
+
+.header__nav a:hover{
+    color: white;
+    transition: 300ms linear;
+}
+
+.header__login-btn{
+    color: var(--text-color);
+    font-size: 13px;
+    background-color: var(--dark-400);
+    border: 1px solid var(--dark-200);
+    border-radius: 8px;
+    padding: 0 20px;
+    height: 36px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+
+    transition: 100ms linear;
+}
+.header__login-btn:hover{
+    background-color: var(--dark-300);
+    color: white;
+    transition: 300ms linear;
+}
