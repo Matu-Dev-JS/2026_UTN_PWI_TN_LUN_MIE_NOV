@@ -41,14 +41,20 @@ header{
 }
 
 .header__icon{
-    transform: scale(1.2);
+    width: 110px;
     color: white;
+   /*  border: 1px solid yellow; */
+}
+
+.header__icon svg{
+    transform: scale(1.2);
 }
 
 .header__nav{
     display: flex;
     flex-direction: row;
     gap: 48px;
+   /*  border: 1px solid yellowgreen; */
 }
 
 .header__nav a{
@@ -83,4 +89,21 @@ header{
     background-color: var(--dark-300);
     color: white;
     transition: 300ms linear;
+}
+
+/* mediaqueries */
+/* 
+@media screen and (max-width: 800px) {
+    body{
+        background-color: red;
+    }
+} */
+
+@media screen and (max-width: 1250px){
+    header{
+        gap: 48px;
+    }
+    .header__nav{
+        flex: 1;
+    }
 }
