@@ -1,0 +1,74 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background-color: #18191B;
+}
+
+h2 {
+    font-weight: 500;
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+
+li {
+    list-style: none;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+}
+
+.flex-container {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    align-items: start;
+    gap: 20px;
+    width: 766px;
+}
+
+.contribucion-container {
+    border-radius: 10px;
+    border: 1px solid gray;
+    padding: 2px;
+    display: flex;
+    flex-direction: column;
+}
+
+.contribucion {
+   
+    /* min-height: 130px; */
+    /* height: 75px; */
+    background-color: #18191B;
+    padding: 16px;
+    border-bottom: 1px solid gray;
+}
+
+/* El ultimo hijo con clase contribucion NO tiene borde inferior */
+.contribucion:last-child {
+    border-bottom: none;
+}
+
+.contribucion-data {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+a:hover {
+    text-decoration: underline;
+}
