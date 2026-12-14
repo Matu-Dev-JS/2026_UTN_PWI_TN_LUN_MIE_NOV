@@ -53,6 +53,10 @@ li {
     border-bottom: 1px solid gray;
 }
 
+.contribucion-especial{
+    background-color: yellow;
+}
+
 /* El ultimo hijo con clase contribucion NO tiene borde inferior */
 .contribucion:last-child {
     border-bottom: none;
