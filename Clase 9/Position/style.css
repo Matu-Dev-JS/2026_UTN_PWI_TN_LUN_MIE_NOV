@@ -1,0 +1,69 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.padre{
+    background-color: greenyellow;
+    height: 200vh;
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.hijo{
+    width: 200px;
+    height: 300px;
+}
+
+.hijo-1{
+    background-color: red;
+}
+.hijo-2{
+    background-color: blueviolet;
+    /* position: relative;
+    left: 200px;
+    bottom: -100px; */
+    position: absolute;
+    right: 0px;
+    bottom: 0px;
+}
+.hijo-3{
+    background-color: blue;
+}
+
+/* 
+position sirve para hacer ajustes de posicion de los elementos,
+estos ajustes son ajustes especiales y por lo general no se pueden hacer con flexbox
+
+Existen 5 tipos de position: 
+- static: 
+    - Es el position por defecto
+    - No hace nada, se comporta como naturalmente se debe comportar un elemento
+- relative:
+    - Sirve para posicionar un elemento respecto a su posicion original (relativo a su posicion original)
+- absolute:
+    - Sirve para posicionar un elemento eliminando su posicion original
+    - Se posiciona respecto al padre con position no-static mas cercano, si no encuentra a un padre con position no-static entonces recurrira al VIEWPORT (Esta caracteristica se recomienda evitar)
+- fixed
+- sticky
+*/
+
+.video-container{
+    position: relative;
+    width: 600px;
+}
+.video-container video{
+    width: 100%;
+
+}
+
+.video-button{
+    position: absolute;
+    right: 16px;
+    bottom: 16px;
+}
