@@ -1,0 +1,13 @@
+:root{
+    --primary-color-100: #F2EFFF;
+    --primary-color-300: #9D99FF;
+    --primary-color-500: #673DE6;
+    --primary-color-700: #291754;
+    --primary-color-900: #171225;
+
+    --text-color-dark-normal: #18181A;
+    --text-color-dark-light: #000000BF;
+
+    --text-color-light-normal: #FFFFFF;
+    --text-color-light-light: #F2EFFF;
+}
