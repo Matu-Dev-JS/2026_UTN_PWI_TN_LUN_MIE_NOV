@@ -1,3 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
+
 :root{
     --primary-color-100: #F2EFFF;
     --primary-color-300: #9D99FF;
@@ -10,4 +14,198 @@
 
     --text-color-light-normal: #FFFFFF;
     --text-color-light-light: #F2EFFF;
+
+    --bg-color: #F5F5F6;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "DM Sans", sans-serif;
+}
+
+body{
+    background-color: var(--bg-color);
+    width: 100vw;
+    overflow-x: hidden;
+}
+
+ul{
+    list-style-type: none;
+}
+
+
+.services-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 40px;
+    margin: 50px 0;
+}
+
+.section-content{
+    max-width: 1568px;
+
+}
+
+.services-list{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+
+    overflow-x: auto;
+}
+
+.service-card{
+    background-color: white;
+    max-width: 360px;
+    min-width: 320px;
+    flex: 1;
+    padding: 24px;
+    border-radius: 24px;
+    box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.027);
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    /* max-height: 600px;
+    overflow-y: auto; */
+
+}
+
+.service-card__block{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.service__offer-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+}
+
+.badge-pill{
+    font-size: 12px;
+    color: var(--primary-color-500);
+    font-weight: 700;
+    background-color: var(--primary-color-100);
+    padding: 2px 4px;
+    border-radius: 10px;
+}
+
+.service-card__title{
+    font-size: 18px;
+    color: var(--text-color-dark-normal);
+    font-weight: 600;
+}
+
+.paragraph{
+    font-size: 14px;
+}
+
+.paragraph--small{
+    font-size: 12px;
+    color: var(--text-color-dark-light);
+}
+
+
+.service-card__original-price{
+    color: var(--text-color-dark-light);
+    text-decoration: line-through 1px solid var(--text-color-dark-light);
+    font-size: 14px;
+}
+.service-card__real-price{
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.real-price-per-month{
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.btn{
+    padding: 12px 40px;
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 16px;
+    font-size: 16px;
+    font-weight: 600;
+
+   /*  height: 50px;
+
+    overflow: auto; */
+}
+
+.btn-secondary{
+    border: 1px solid var(--primary-color-500);
+    background-color: white;
+    color: var(--primary-color-500);
+}
+
+.btn-primary{
+    border: 1px solid var(--primary-color-500);
+    background-color: var(--primary-color-500);
+    color: white;
+}
+
+.service-card__divider{
+    height: 1px;
+    background-color: #0000002c;
+}
+
+.service-card__services-list{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 14px;
+}
+
+.service-card__service{
+    display: flex;
+    gap: 5px;
+}
+
+.service-card__service i{
+    font-size: 14px;
+}
+
+.services-card__services-list-title{
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+@media screen and (max-width: 1400px) {
+    .services-list{
+        max-width: 100vw;
+        padding-left: 40px;
+        padding-right: 40px;
+        padding-bottom: 10px;
+    }
+}
+
+@media screen and (max-width: 760px) {
+    .services-list{
+        flex-direction: column;
+        padding: 0;
+        max-width: none;
+        padding-left: 0;
+        padding-right: 0;
+        padding-bottom: 0;
+        overflow-x: hidden;
+    }
+
+    .services-section{
+        padding: 0 16px;
+        align-items: center;
+    }
+
+    .service-card{
+        min-width: auto;
+    }
 }
