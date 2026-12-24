@@ -66,6 +66,7 @@ Operaciones aritmeticas
 /* 
 EXCEPCION DE NAN:
     Cualquier operacion excepto concatenacion con NaN da como resultado NaN
+    Es incomparable, nisiquiera es igual a si mismo
 
 CONCATENACION: + Es la union de dos strings
     Ocurre cuando almenos 1 dato de los operados sea string
@@ -98,3 +99,87 @@ MULTIPLICACION: *
 DIVISION: /
     SIEMPRE DEVUELVE UN NUMERO
 */
+
+/* 
+Comparadores: Comparar 2 datos
+Siempre devuelven booleanos
+
+Igualdad: ==
+    1 == 1
+Diferencia: !=
+    1 != 1
+
+Estricta igualdad: === (Compara por valor y tipo de datos)
+    1 === '1' 
+
+Estricta diferencia: !== (Compara por valor y tipo datos)
+Mayor: >
+Menor: <
+Mayor o igual: >=
+Menor o igual: <=
+*/
+
+/* 
+OPERADORES LOGICOS:
+
+NOT (!): Devuelve el valor booleano opuesto
+    !true = false
+    !'hola' = false
+
+OR (||): Selecciona entre 2 datos
+    Si el primer valor es truthy entonces devuelve el primero
+    Sino el segundo
+
+    EJ: 9 || 10
+    EJ: 0 || null
+
+    Tabla de la verdad
+        En or para que devuelva verdadero almenos 1 de condiciones debe cumplirse
+            true || true = true
+            true || false = true
+            flase || true = true
+            false || false = false
+
+AND (&&) Selecciona entre 2 datos
+    Si el primer valor es truthy entonces devuelve el segundo
+    Sino el primero
+
+    Tabla de la verdad
+        En and para que devuelva verdadero ambas condiciones deben cumplirse
+            true && true = true
+            true && false = false
+            flase && true = false
+            false && false = false
+
+*/
+
+
+let esDeDia = true
+let dinero = 50
+
+//Salgo al super si es de dia y tengo mas de 100 pesos
+
+let salgoAlSuper = esDeDia === true && dinero > 100
+let noSalgoAlSuper = !salgoAlSuper
+
+//Salgo al super si es de dia o tengo mas de 100 pesos
+
+//let salgoAlSuper_2 = esDeDia === true || dinero > 100
+
+console.log("Debo salir al super: " + salgoAlSuper)
+
+if(salgoAlSuper){
+    console.log("Podes ir al super")
+}
+else{
+    console.log("No da para ir...")
+}
+
+let nombre = 'juan'
+
+if(nombre === 'pepe'){
+    console.log("me gusta ese nombre")
+}
+else{
+    console.log("Quien sos?")
+}
