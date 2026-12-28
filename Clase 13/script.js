@@ -81,7 +81,7 @@ Solicitar al usuario un precio, si el precio es mayor a 1 entonces decir cuanto 
 4. Mostrar el iva por alerta o consola
 */
 
-const IVA = 21
+/* const IVA = 21
 
 let precio = prompt("Ingrese un precio")
 
@@ -91,5 +91,22 @@ if(precio > 1){
 }
 else{
     alert("Numero no valido!")
-}
+} */
 
+
+
+/* 
+Solicitar al usuario un numero del 1 al 7, suponiendo que el usuario ingresara un numero.
+Validar que este sea del 1 al 7 y en caso de valer 
+    1 decir 'Hoy es lunes'
+    2 decir 'Hoy es martes'
+    3 decir 'Hoy es miercoles'
+    ...
+    7 decir 'Hoy es domingo'
+
+
+1. Solicitar numero al usuario
+2. Validar numero sea entre 1 y 7 inclusive
+3. Dependiendo el numero determinar el dia
+
+*/
