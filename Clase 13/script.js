@@ -63,7 +63,7 @@ console.log(vida) */
 10 */
 
 
-let nombre = 'pepe'
+/* let nombre = 'pepe'
 
 if (nombre === 'pepe') {
     let nombre = 'sandia'
@@ -71,7 +71,7 @@ if (nombre === 'pepe') {
 }
 
 console.log(nombre)
-
+ */
 
 /* 
 Solicitar al usuario un precio, si el precio es mayor a 1 entonces decir cuanto costara el iva de ese precio (21% mas)
@@ -117,7 +117,7 @@ numero === '1'
 
 */
 
-let numero = prompt("Ingresar un numero")
+/* let numero = prompt("Ingresar un numero")
 numero = Number(numero)
 
 if (numero >= 1 && numero <= 7) {
@@ -147,5 +147,37 @@ else {
     alert("Numero equivocado")
 }
 
+ */
 
 
+
+/* 
+Funciones
+
+Son un bloque de codigo parametrizable guardado en memoria
+*/
+
+//Declaracion de una funcion
+function sumar(a, b){
+    console.log('Hago una suma')
+    let suma = a + b
+    console.log("la suma entre " + a + ' + ' + b + ' es ' + suma)
+    return suma
+}
+
+
+//llamada / invocacion
+//La funcion es llamada a ejecutarse
+
+let total = sumar(5, 5)
+console.log('Guardo el resultado ' + total + ' en la DB')
+
+
+
+/* 
+Crear la funcion calcularIva que reciba un precio (asumiendo que el precio es positivo y esta bien) y retorne el 21% de ese precio
+
+EJ:
+    calcularIva(100) => 21
+    calcularIva(200) => 42
+*/
