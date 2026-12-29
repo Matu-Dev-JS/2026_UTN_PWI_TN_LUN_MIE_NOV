@@ -65,7 +65,7 @@ console.log(vida) */
 
 let nombre = 'pepe'
 
-if(nombre === 'pepe'){
+if (nombre === 'pepe') {
     let nombre = 'sandia'
     console.log("da para comer " + nombre)
 }
@@ -109,4 +109,43 @@ Validar que este sea del 1 al 7 y en caso de valer
 2. Validar numero sea entre 1 y 7 inclusive
 3. Dependiendo el numero determinar el dia
 
+Si el numero no es entre 1 y 7 lanzar 'numero de dia invalido'
+
+Recomendacion:
+Empiezen solicitando un numero y probando el caso del 1, osea que cuando ingresen 1 apareza por alerta el 'Hoy es lunes'
+numero === '1'
+
 */
+
+let numero = prompt("Ingresar un numero")
+numero = Number(numero)
+
+if (numero >= 1 && numero <= 7) {
+    if (numero === 1) {
+        alert("hoy es Lunes")
+    }
+    else if (numero === 2) {
+        alert("hoy es Martes")
+    }
+    else if (numero === 3) {
+        alert("hoy es Miercoles")
+    }
+    else if (numero === 4) {
+        alert("hoy es Jueves")
+    }
+    else if (numero === 5) {
+        alert("hoy es Viernes")
+    }
+    else if (numero === 6) {
+        alert("hoy es Sabado")
+    }
+    else if (numero === 7) {
+        alert("hoy es Domingo")
+    }
+}
+else {
+    alert("Numero equivocado")
+}
+
+
+
