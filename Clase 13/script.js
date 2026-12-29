@@ -181,3 +181,10 @@ EJ:
     calcularIva(100) => 21
     calcularIva(200) => 42
 */
+
+function calculariva( precio ){
+    let iva = precio * 0.21
+    return iva
+}
+
+console.log('El iva de $100 es $' + calculariva(100) )
