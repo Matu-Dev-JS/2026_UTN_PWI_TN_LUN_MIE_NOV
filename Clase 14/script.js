@@ -70,3 +70,18 @@ Sumarizar precio * cantidad de los 3 productos y mostrar por consola 'El total d
 
 Asumimos que el usuario es un crack y siempre da numeros positivos
 */
+
+let totalCarrito = 0
+
+for(
+    let iterator = 0;
+    iterator < 3;
+    iterator = iterator + 1
+){
+    let precio = prompt('Ingresar un precio')
+    let cantidad = prompt('Ingresar la cantidad')
+
+    totalCarrito = totalCarrito + ( Number(precio) * Number(cantidad) )
+}
+
+console.log( 'El total de tu carrito es $' + totalCarrito )
