@@ -70,7 +70,7 @@ Sumarizar precio * cantidad de los 3 productos y mostrar por consola 'El total d
 
 Asumimos que el usuario es un crack y siempre da numeros positivos
 */
-
+/* 
 let totalCarrito = 0
 
 for(
@@ -84,4 +84,47 @@ for(
     totalCarrito = totalCarrito + ( Number(precio) * Number(cantidad) )
 }
 
-console.log( 'El total de tu carrito es $' + totalCarrito )
+console.log( 'El total de tu carrito es $' + totalCarrito ) */
+
+
+
+/* let contrasena_correcta = 'pepe123'
+
+let contrasena = prompt('Ingresa la contraseña')
+
+while(contrasena != contrasena_correcta){
+    contrasena = prompt('Error, ingresa la contraseña')
+
+}
+
+alert('Contraseña correcta') */
+
+
+/* 
+Para saber si un numero es valido o no podemos usar isNaN
+es una funcion nativa que al darle un dato devuelve true si el dato es un NaN sino te devuelve false, que significa que el dato es o puede ser un numero
+
+isNaN transforma el dato a numero, si el resultado es NaN, isNaN devuelve true
+Si el resultado no es NaN devuelve false
+
+isNaN('hola') //true
+isNaN('1') //False
+isNaN(null) //false
+isNaN(undefined) //true
+*/
+
+/* 
+Debemos hacer un validador de numero
+Vamos a pedirle al usuario un numero, si el dato que ingreso es incorrecto entonces debemos decirle en un prompt 'Error, dato no valido, el dato debe ser un numero, volve a ingresar'
+
+Recomendaciones: 
+    prompt que tipo/s de datos puede retornar?
+        string: cuando el usuario da aceptar
+        null: cuando el usuario da cancelar
+
+    Casos que un dato NO es coinsiderado un numero:
+    '' 
+    null
+    'hola' o parecidos
+    'e12' 
+*/
