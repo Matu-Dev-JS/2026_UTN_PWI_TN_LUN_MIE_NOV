@@ -134,7 +134,7 @@ let isNaNInput = isNaN(input)
 console.log(isNaN(input))
 /* alert(isNaN(input)) */
 
-if(isNaN(input)){
+if (isNaN(input)) {
     console.log("No es un numero...")
 }
 
@@ -149,3 +149,68 @@ ej:
     
 
 */
+
+/* let numero = prompt('ingrese un número')
+while (numero === null || numero === '' || isNaN(numero)) {
+    numero = prompt('No es un número válido')
+}
+alert('Número válido')
+ */
+
+/* 
+function pedirNumero(){
+    let dato = prompt('Ingresa tu dato')
+    while( isNaN(dato) || dato === '' || dato === null){
+        dato = prompt('Error, Ingresa el dato de nuevo')
+    }
+    return Number(dato)
+}
+
+pedirNumero() */
+
+
+/* 
+
+Crear la funcion sumar que reciba 2 numeros y retorne la suma de ambos numeros (No hace falta validar numeros)
+Crear la funcion restar que reciba 2 numeros y retorne la resta de ambos numeros (No hace falta validar numeros)
+Crear la funcion calcular que reciba 2 numeros y una operacion (puede ser '+' o '-'). En base a la operacion debe invocar a la funcion de sumar o restar
+
+calcular(1, 1, '+') // 2
+
+calcular(2, 1, '-') // 1
+
+calcular(2, 2, 'pepe') //null
+
+
+
+Crear una nueva funcion llamada inicializarCalculadora
+
+Solicitara al usuario por una operacion entre las disponibles (actualmente '+' y '-'). Si el usuario ingresa una operacion no valida, debe volver a solicitar hasta que ingrese una valida (Esto conviene tenerlo en una funcion aparte)
+
+Solicitara 2 numeros (aca conviene usar la funcion pedirNumero)
+
+Invocara a la funcion calcular para determinar el resultado.
+
+*/
+
+
+function sumar(numero1, numero2) {
+    return numero1 + numero2;
+}
+function restar(numero1, numero2) {
+    return numero1 - numero2;
+}
+
+function calcular(numero1, numero2, operacion) {
+
+    if (operacion === '+') {
+        return sumar(numero1, numero2);
+
+    } else if (operacion === '-') {
+        return restar(numero1, numero2);
+
+    } else {
+        return null;
+    }
+
+}
