@@ -128,3 +128,24 @@ Recomendaciones:
     'hola' o parecidos
     'e12' 
 */
+let input = 'hola'
+
+let isNaNInput = isNaN(input)
+console.log(isNaN(input))
+/* alert(isNaN(input)) */
+
+if(isNaN(input)){
+    console.log("No es un numero...")
+}
+
+
+/* 
+Hacer una funcion llamada pedirNumero que solicite via prompt un numero, lo valide y lo retorne como numero
+Si el dato no es numero debe volver a solicitar
+
+
+ej:
+    pedirNumero() //devuelve el numero que escribio el usuario
+    
+
+*/
